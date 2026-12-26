@@ -26,15 +26,15 @@ https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
 #EXTINF:-1 tvg-id="VietNam Today" tvg-name="VietNam Today" tvg-logo="https://i.imgur.com/p9bWxfm.png" group-title="VTV",VietNam Today
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=vietnam-today&ext=.m3u8
 #EXTINF:-1 tvg-name="HTV1" tvg-logo="https://dvtshophcm.com/iptv/logo/htv1.png" group-title="HTV",HTV1
-https://freem3u.xyz/api/live/play.m3u8?vid=190
+https://1011154949.vnns.net/CDN-FPT/HTV1-SD-ABR/HTV-ABR/HTV1-SD-720p/chunks.m3u8
 #EXTINF:-1 tvg-name="HTV2" tvg-logo="https://dvtshophcm.com/iptv/logo/htv2.png" group-title="HTV",HTV2
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv2&ext=.m3u8
 #EXTINF:-1 tvg-name="HTV3" tvg-logo="https://dvtshophcm.com/iptv/logo/htv3.png" group-title="HTV",HTV3
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv3&ext=.m3u8
 #EXTINF:-1 tvg-name="HTV4" tvg-logo="https://dvtshophcm.com/iptv/logo/htv4.png" group-title="HTV",HTV4
-https://freem3u.xyz/api/live/play.m3u8?vid=9
+https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8?XSignKey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiWC1EUk0iLCJqdGkiOiJlZGZhOTlmNC0xNzZhLTRkZTYtYWUxNC0zMTU2MDE2NjE2Y2UiLCJleHRyYURhdGEiOiJUaGlzIGlzIGFkZGl0aW9uYWwgZGF0YSB0byBpbmNyZWFzZSB0aGUgcGF5bG9hZCBzaXplLiIsImV4cCI6MTc5NDkxMTM1NiwiaXNzIjoiaHR2Yy5jb20udm4iLCJhdWQiOiJodHZjLmNvbS52biJ9.LSBvXeL_MRz9rjvaABoVXIEtgxJfiT_e55k-4usxOlM
 #EXTINF:-1 tvg-id="htv5" tvg-name="HTV5 - B Channel" tvg-logo="https://dvtshophcm.com/iptv/logo/htv5_b_channel.png" group-title="HTV",HTV5 - B Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=151
+https://1011154949.vnns.net/CDN-FPT/HTV5-HD-ABR/HTV-ABR/HTV5-HD-1080p/chunks.m3u8
 #EXTINF:-1 tvg-id="HTV7" tvg-name="HTV7" tvg-logo="https://dvtshophcm.com/iptv/logo/htv7.png" group-title="HTV",HTV7
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv7&ext=.m3u8
 #EXTINF:-1 tvg-id="HTV9" tvg-name="HTV9" tvg-logo="https://dvtshophcm.com/iptv/logo/htv9.png" group-title="HTV",HTV9
