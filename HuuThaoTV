@@ -20,7 +20,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
 #EXTINF:-1 tvg-id="VTV10" tvg-name="VTV10" tvg-logo="https://dvtshophcm.com/iptv/logo/vtv10.png" group-title="VTV",VTV10
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
 #EXTINF:-1 tvg-id="ANTV HD" tvg-name="ANTV HD" tvg-logo="https://freem3u.xyz/static/images/thietyeu/antv.png" group-title="VTV",ANTV HD
-https://freem3u.xyz/api/live/play.m3u8?vid=20
+https://dvtshophcm.com/iptv/tvplus/play.php?ch=antv&ext=.m3u8
 #EXTINF:-1 tvg-id="QPVN HD" tvg-name="QPVN HD" tvg-logo="https://freem3u.xyz/static/images/thietyeu/qpvn.png" group-title="VTV",QPVN HD
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
 #EXTINF:-1 tvg-id="VietNam Today" tvg-name="VietNam Today" tvg-logo="https://i.imgur.com/p9bWxfm.png" group-title="VTV",VietNam Today
@@ -41,8 +41,6 @@ https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv7&ext=.m3u8
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv9&ext=.m3u8
 #EXTINF:-1 tvg-id="HTV The Thao" tvg-name="HTV Thể Thao" tvg-logo="https://dvtshophcm.com/iptv/logo/htv_the_thao.png" group-title="HTV",HTV Thể Thao
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv-the-thao&ext=.m3u8
-#EXTINF:-1 tvg-name="HTVC Ca Nhạc" tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_ca_nhac.png" group-title="HTV",HTVC Ca Nhạc
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-ca-nhac&ext=.m3u8
 #EXTINF:-1 tvg-name="HTVC Du Lịch và Cuộc Sống" tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_du_lich_va_cuoc_song.png" group-title="HTV",HTVC Du Lịch và Cuộc Sống
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-du-lich&ext=.m3u8
 #EXTINF:-1 tvg-name="HTVC Gia Đình" tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_gia_dinh.png" group-title="HTV",HTVC Gia Đình
@@ -72,27 +70,23 @@ https://live.canthotv.vn/cs2/live.stream/chunklist_w1497265452.m3u8
 #EXTINF:-1 tvg-name="Cần Thơ 3" tvg-logo="https://freem3u.xyz/static/images/diaphuong/caicach/cantho3_new.png" group-title="Địa Phương",Cần Thơ 3
 https://live.canthotv.vn/cs3/tv/chunklist_w1003748170.m3u8
 #EXTINF:-1 tvg-name="An Giang 1" tvg-logo="https://i.imgur.com/0TkI4Ar.png" group-title="Địa Phương",An Giang 1
-https://freem3u.xyz/api/live/play.m3u8?vid=66
-#EXTINF:-1 tvg-name="An Giang 2" tvg-logo="https://i.imgur.com/0TkI4Ar.png" group-title="Địa Phương",An Giang 2
-https://freem3u.xyz/api/live/play.m3u8?vid=35
+https://dvtshophcm.com/iptv/tvplus/play.php?ch=vtvgo_231&ext=.m3u8
 #EXTINF:-1 tvg-name="An Giang 3" tvg-logo="https://i.imgur.com/0TkI4Ar.png" group-title="Địa Phương",An Giang 3
 https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
 #EXTINF:-1 tvg-name="Cà Mau" tvg-logo="https://i.imgur.com/ZKV1ok2.png" group-title="Địa Phương",Cà Mau
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-name="Đồng Nai 1" tvg-logo="https://i.imgur.com/DCLUAqZ.png" group-title="Địa Phương",Đồng Nai 1
-http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8
+https://luuchieu.truyenhinhso.vn/media/live/6910E4E4CB9096DAFF1E917C/index.m3u8
 #EXTINF:-1 tvg-name="Đồng Nai 2" tvg-logo="https://i.imgur.com/8qlDA5N.png" group-title="Địa Phương",Đồng Nai 2
-http://118.107.85.4:1935/live/smil:DNTV2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="dongnai3" tvg-name="Đồng Nai 3" tvg-logo="https://i.postimg.cc/XrFQ7Ysd/DN3.png" group-title="Địa Phương",Đồng Nai 3
-https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3
+https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Đồng Tháp 1" tvg-logo="https://i.imgur.com/TqAz7ET.png" group-title="Địa Phương",Đồng Tháp 1
-https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
+https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
 #EXTINF:-1 tvg-name="Đồng Tháp 2" tvg-logo="https://i.imgur.com/PfETBEp.png" group-title="Địa Phương",Đồng Tháp 2
-https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8
+https://liveh34.vtvprime.vn/hls/DONGTHAP2/03.m3u8
 #EXTINF:-1 tvg-name="Lâm Đồng 1" tvg-logo="https://i.imgur.com/iaexSxL.png" group-title="Địa Phương",Lâm Đồng 1
-http://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/LAMDONG1/tc-p720/index.m3u8?pull=c98c5e886a68d7c20059d53f478f0545ebf72708156fa54f169be713886d5d65
 #EXTINF:-1 tvg-name="Lâm Đồng 2" tvg-logo="https://i.imgur.com/iaexSxL.png" group-title="Địa Phương",Lâm Đồng 2
-http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8
+https://liveh34.vtvprime.vn/hls/LAMDONG/03.m3u8
 #EXTINF:-1 tvg-name="Tây Ninh" tvg-logo="https://i.imgur.com/HFm3hbC.png" group-title="Địa Phương",Tây Ninh
 https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8
 #EXTINF:-1 tvg-name="Đà Nẵng 1" tvg-logo="https://i.imgur.com/EdXvjrH.png" group-title="Địa Phương",Đà Nẵng 1
@@ -102,9 +96,7 @@ https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u
 #EXTINF:-1 tvg-name="Đắk Lắk" tvg-logo="https://i.imgur.com/jtyDVU5.png" group-title="Địa Phương",Đắk Lắk
 https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8
 #EXTINF:-1 tvg-name="Gia Lai" tvg-logo="https://i.imgur.com/z7l0ZZg.png" group-title="Địa Phương",Gia Lai
-https://tv.gialaitv.vn/tv.m3u8
-#EXTINF:-1 tvg-name="Huế" tvg-logo="https://i.imgur.com/HQ7jCa6.png" group-title="Địa Phương",Huế
-https://live.trt.com.vn/TRT-Online/chunklist.m3u8
+http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
 #EXTINF:-1 tvg-name="Khánh Hòa 1" tvg-logo="https://i.imgur.com/N2gUYoh.png" group-title="Địa Phương",Khánh Hòa 1
 https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8
 #EXTINF:-1 tvg-name="Khánh Hòa 2" tvg-logo="https://i.imgur.com/N2gUYoh.png" group-title="Địa Phương",Khánh Hòa 2
@@ -114,7 +106,7 @@ https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8
 #EXTINF:-1 tvg-id="quangngai" tvg-name="Quảng Ngãi 1" tvg-logo="https://i.postimg.cc/pdnCmw7y/QNg-TV1.png" group-title="Địa Phương",Quảng Ngãi 1
 https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8
 #EXTINF:-1 tvg-id="quangngai2" tvg-name="Quảng Ngãi 2" tvg-logo="https://i.postimg.cc/0j90HbNC/QNg-TV2.png" group-title="Địa Phương",Quảng Ngãi 2
-https://live.fptplay53.net/epzsd1/quangngai01_hls.smil/chunklist_b2500000.m3u8
+https://ott3.nethubtv.vn/live/bentretv/chunklist_2.m3u8
 #EXTINF:-1 tvg-name="Quảng Trị" tvg-logo="https://i.imgur.com/xl4m2mn.png" group-title="Địa Phương",Quảng Trị
 https://luuchieu.truyenhinhso.vn/media/live/07F4162EA25E7311C230CA00/index.m3u8
 #EXTINF:-1 tvg-name="Hà Nội 1" tvg-logo="https://i.imgur.com/Je3K25E.png" group-title="Địa Phương",Hà Nội 1
@@ -124,11 +116,11 @@ http://luuchieu.truyenhinhso.vn/media/live/1FCC257A30175B8AC7BC4B3F/index.m3u8
 #EXTINF:-1 tvg-name="Bắc Ninh" tvg-logo="https://i.imgur.com/sPyR9t6.png" group-title="Địa Phương",Bắc Ninh
 https://live.mediatech.vn/live/285f5f227e988ab4445a2138091d3d62e8d/playlist.m3u8
 #EXTINF:-1 tvg-name="Cao Bằng" tvg-logo="https://i.imgur.com/kETe9LN.png" group-title="Địa Phương",Cao Bằng
-http://118.107.85.4:1935/live/smil:CRTV.smil/playlist.m3u8
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/CAOBANG/tc-p720/index.m3u8?pull=9696a44714021d9f7241771acb4e2c33287299f2a7e4aff8eb56d464a4a92049
 #EXTINF:-1 tvg-name="Điện Biên" tvg-logo="https://i.imgur.com/hMDRDxN.png" group-title="Địa Phương",Điện Biên
 https://live-hq.evgcdn.net/live/2855dfeccb7f49a41a2b0441b3bfeda413c/chunklist.m3u8
 #EXTINF:-1 tvg-name="Hà Tĩnh" tvg-logo="https://i.imgur.com/4yIgKKx.png" group-title="Địa Phương",Hà Tĩnh
-https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8
+https://vtvgolive-ott3.vtvdigital.vn/live/hatinhtv/chunklist_2.m3u8
 #EXTINF:-1 tvg-name="Hải Phòng" tvg-logo="https://i.imgur.com/iq9JLb9.png" group-title="Địa Phương",Hải Phòng
 https://live.mediatech.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/playlist.m3u8
 #EXTINF:-1 tvg-name="Hải Phòng 3" tvg-logo="https://i.imgur.com/iq9JLb9.png" group-title="Địa Phương",Hải Phòng 3
@@ -146,7 +138,7 @@ https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
 #EXTINF:-1 tvg-name="Nghệ An" tvg-logo="https://i.imgur.com/FLvFSLS.png" group-title="Địa Phương",Nghệ An
 https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8
 #EXTINF:-1 tvg-name="Phú Thọ" tvg-logo="https://i.imgur.com/LXuRwJY.png" group-title="Địa Phương",Phú Thọ
-https://live.mediatech.vn/live/2856e81d201c99b4649b5c62f3cddad3881/chunklist.m3u8
+http://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8
 #EXTINF:-1 tvg-name="Quảng Ninh 1" tvg-logo="https://i.imgur.com/KVia0uU.png" group-title="Địa Phương",Quảng Ninh 1
 https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/chunklist.m3u8
 #EXTINF:-1 tvg-name="Quảng Ninh 3" tvg-logo="https://i.imgur.com/ci6kzgL.png" group-title="Địa Phương",Quảng Ninh 3
@@ -154,29 +146,19 @@ https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
 #EXTINF:-1 tvg-name="Sơn La" tvg-logo="https://i.imgur.com/xjkm6Zg.png" group-title="Địa Phương",Sơn La
 https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8
 #EXTINF:-1 tvg-name="Thanh Hóa" tvg-logo="https://i.imgur.com/UwTCbZ5.png" group-title="Địa Phương",Thanh Hóa
-http://123.31.36.68/live.m3u8?c=vstv525&q=sd&type=tv&location=NA&pkg=pkg12.hni
-#EXTINF:-1 tvg-name="Tuyên Quang" tvg-logo="https://i.imgur.com/qPZeGPa.png" group-title="Địa Phương",Tuyên Quang
-https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="sctv1hd" tvg-name="SCTV1 HD" tvg-logo="https://img.vtvprime.vn/PYph2rJ-XMzrNFRf8Hv0wb-XDpm2FzIUDN-84ijmLic/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvODJkMDYzOTQtZmEwYi00MWI3LWIzMTYtOWMwMDNkNDBjNjExLnBuZw==.png" group-title="SCTV",SCTV1 HD
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec
+http://cdnet-cdn-02.onsports.vn/hls/THANHHOATV/03.m3u8
 #EXTINF:-1 tvg-id="sctv2hd" tvg-name="SCTV2 HD" tvg-logo="https://img.vtvprime.vn/2-NtvNvKve2iVPZxEjQcsXZE_As2Re-izRbLrmGrsUg/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMjE3ZWExZWYtYzFhMS00NWY0LTg3MzEtM2Y1ODhkZmE0OTBhLnBuZw==.png" group-title="SCTV",SCTV2 HD
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
 #EXTINF:-1 tvg-id="sctv3hd" tvg-name="SCTV3" tvg-logo="https://img.vtvprime.vn/SFR0K5H7NLTMtagNF5BhyqXEv4y5ek45kew7APgJ0Bw/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvM2I4OTk1YzUtMjI1Mi00ZDcwLWI1ZGMtZTdiZDk2YjBlOGIyLnBuZw==.png" group-title="SCTV",SCTV3
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv3/master.m3u8
 #EXTINF:-1 tvg-id="sctv4hd" tvg-name="SCTV4 HD" tvg-logo="https://img.vtvprime.vn/WMTZXKyigQ-RaYPgvoiNsQ-JmSRcv-r_2r-WJB9sQaM/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvNGM4MzMzNWEtZWVkMS00ZDI4LTg5YWYtNThmY2U3NWM2ZDExLnBuZw==.png" group-title="SCTV",SCTV4 HD
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
-#EXTINF:-1 tvg-id="sctv5" tvg-name="SCTV5" tvg-logo="https://raw.githubusercontent.com/PLTV2026/LOGOKENH/main/SCTV5.png" group-title="SCTV",SCTV5
-https://vmttv.dpdns.org/VTVGo/?sctv5
 #EXTINF:-1 tvg-id="sctv6hd" tvg-name="SCTV6" tvg-logo="https://img.vtvprime.vn/PJH8961fmQ4n1-_ft_t1NVX9fo0pGguTp6WwIpb147k/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMzkzNzFlNDgtYWQxYy00NTJhLThiMjItNjUyNzZlYTE2OTJlLnBuZw==.png" group-title="SCTV" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/film360_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8",SCTV6
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8
 #EXTINF:-1 tvg-id="sctv7hd" tvg-name="SCTV7 HD" tvg-logo="https://img.vtvprime.vn/7DdEBmnXEhKFdbrbixhsUGm-f2_qQdT_LAZJ1eTCK4w/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMjlhOWYyZTItODAxZi00MWY2LWI4N2MtZjBjNTgzNzgyMmRhLnBuZw==.png" group-title="SCTV",SCTV7 HD
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
-#EXTINF:-1 tvg-id="sctv8hd" tvg-name="SCTV8 HD" tvg-logo="https://img.vtvprime.vn/18HDa6ZsHK3OfmnSB8o8bfL3t6-BLtVjXCpN-nCfx5k/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvYWRlZTMxMDAtNmU0Yy00NmNlLTliODItZjQwMTgzNWJkY2VjLnBuZw==.png" group-title="SCTV",SCTV8 HD
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv8-c12d138b
 #EXTINF:-1 tvg-id="sctv9" tvg-name="SCTV9" tvg-logo="https://vietanhtv.id.vn/logo/sctv9.png" group-title="SCTV",SCTV9
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8
-#EXTINF:-1 tvg-id="sctv10hd" tvg-name="SCTV10 HD" tvg-logo="https://raw.githubusercontent.com/PLTV2026/LOGOKENH/main/SCTV10.png" group-title="SCTV",SCTV10 HD
-https://vmttv.dpdns.org/VTVGo/?sctv10
 #EXTINF:-1 tvg-id="sctv11hd" tvg-name="SCTV11 HD" tvg-logo="https://img.vtvprime.vn/eWaND4ssKhduh3y8xyVnH7HU6rpSMq7YtmP8GMOgA-E/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMjRmNDYwNzgtZjcxNy00N2U3LTk3ZjUtYTBlYjkyNGRmYTZmLnBuZw==.png" group-title="SCTV",SCTV11 HD
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
 #EXTINF:-1 tvg-id="sctv12hd" tvg-name="SCTV12 HD" tvg-logo="https://img.vtvprime.vn/jYKJvoPERv5Gx9AWhslxlbdc4rzM2ICyqyChjz3ipi0/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvYjM0MmI2NGYtNDkxNC00NDFlLTk3YTEtZGJlMmE2ZGIxZDJmLnBuZw==.png" group-title="SCTV",SCTV12 HD
@@ -193,14 +175,10 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8
 #EXTINF:-1 tvg-id="sctv20hd" tvg-name="SCTV20 HD" tvg-logo="https://img.vtvprime.vn/KjBSuEOs9GW5Y_2vOHKbyXkk4iwEqW6Kn7CgFhyTmQ8/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvYzNlZTRlMTYtM2I0MC00MTdjLTlkOWUtZWI3OWQzYTY5MjgzLnBuZw==.png" group-title="SCTV",SCTV20 HD
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8
-#EXTINF:-1 tvg-id="sctv21hd" tvg-name="SCTV21 HD" tvg-logo="https://img.vtvprime.vn/RdeNdMbxoQT-YD6ftVkMaASU1ABNvqODYxkdAQrMYEY/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvYmI4ZjcyYmItZTM4Mi00ZjU2LTgzMTQtNTlhZTllZDY0NjhjLnBuZw==.png" group-title="SCTV",SCTV21 HD
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv-21-57de221a
 #EXTINF:-1 tvg-id="sctv22hd" tvg-name="SCTV22" tvg-logo="https://img.vtvprime.vn/8EDc4aHKZhga3-JQ72NQf06cwtefrcE_jgxUPiKUA_E/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMjk2OTYyYTktOWIwNy00YThmLWE5ZWUtYzY0NmY4YWI2M2Y1LnBuZw==.png" group-title="SCTV" catchup="append" catchup-days="2" catchup-source="/catchup2/829/${start}/${end}/tvid_sctv22hd",SCTV22
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv22/master.m3u8
 #EXTINF:-1 tvg-id="sctvhdpth" tvg-name="SCTV Phim Tổng Hợp" tvg-logo="https://img.vtvprime.vn/cf-cQKJDbIW9958UPPY8xOI8hO8vX_DZFbSv5-4jE1E/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvOWU5N2QxMzEtM2Q5ZS00ODVmLWFkNzYtODk5YzkzYjQ0YjM5LnBuZw==.png" group-title="SCTV",SCTV Phim Tổng Hợp
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/master.m3u8
-#EXTINF:-1 tvg-id="sctv4k" tvg-name="SCTV 4K" tvg-logo="https://imaginary.endpoint.cdn.sctvonline.vn/tenants/none_tenant/photos/logo-sctv4k_e0a24400.jpg" group-title="SCTV",SCTV 4K
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv-4k
 #EXTINF:-1 tvg-id="OnHomeShopping" tvg-name="On HomeShopping" tvg-logo="https://raw.githubusercontent.com/hieu-TQS/LOGO-IPTV/main/hom.png" group-title="VTVcab",On HomeShopping
 https://livevlisctcdnw.seenow.vn/mean/VTVCAB13/manifest.mpd
 #EXTINF:-1 tvg-id="onviegiaitri" tvg-name="ON Vie Giải Trí" tvg-logo="https://raw.githubusercontent.com/hieu-TQS/LOGO-IPTV/main/ongiai.png" group-title="VTVcab",ON Vie Giải Trí
@@ -234,9 +212,9 @@ https://livevlisctcdnw.seenow.vn/livesnv2/BIBI_PLUS_clear/manifest.mpd
 #EXTINF:-1 tvg-id="onlife" tvg-name="On Life" tvg-logo="https://raw.githubusercontent.com/hieu-TQS/LOGO-IPTV/main/life.png" group-title="VTVcab" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab22-life-tv/${start}/${offset}",On Life
 https://livevlisctcdnw.seenow.vn/livesnv2/LIFE_TV/manifest.mpd
 #EXTINF:-1 tvg-id="onsports" tvg-name="ON Sports HD" tvg-logo="https://img.vtvprime.vn/LbErgCyAO8oeCvdoXtn2YD7Dmdq-5Ck_kd_j3KRiQOw/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMzQ2ODU3N2ItZDllZC00YzQxLThhODEtZmNmNzc1YTkxYjIzLnBuZw==.png" group-title="VTVcab",ON Sports HD
-http://aismile.dpdns.org/play/Xp0xPSl85wdNA55xBqtBGdOOvy-m3p9K5-Cg-HdYvfk/ts
+http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="onsportsplus" tvg-name="ON Sports+" tvg-logo="https://img.vtvprime.vn/DQooNd3FvN5ZOr4IFRPGTCdrGYYo54iHoJtKZw7IGJ8/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvNDkxYzkxNDItOWEzZi00MDNmLWExOTMtZDdkZGIzYmM0MzI1LnBuZw==.png" group-title="VTVcab",ON Sports+
-http://aismile.dpdns.org/play/Xp0xPSl85wdNA55xBqtBGdjvrwZKrL-vbYz4nY_dUms/ts
+http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="onfootball" tvg-name="ON Football HD" tvg-logo="https://img.vtvprime.vn/wADmCTC1blGfZsAXsLdID5Ga0lbin-QoM9RFyvh8iTE/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvN2U0YzQwOTItYmM4OS00ZTU3LWI3MTUtNGU5ZTkzZjA4NmIyLnBuZw==.png" group-title="VTVcab",ON Football HD
 http://aismile.dpdns.org/play/Xp0xPSl85wdNA55xBqtBGZ3jVwbodnd-XsYnXY4nccw/ts
 #EXTINF:-1 tvg-id="onsportsnews" tvg-name="ON Sports News" tvg-logo="https://img.vtvprime.vn/eCd__H3xHmm7u3gZ5gVuuUcUurti3lVCuf6K0jhFdL0/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvZDI1OWVkYzYtMzYwMC00ZjU0LWE2MmUtZDdhMzc5MTY5M2FlLnBuZw==.png" group-title="VTVcab",ON Sports News
@@ -328,8 +306,24 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 tvg-id="tlchd" tvg-name="Travel Living Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/1280px-TLC_Logo.svg.png" group-title="Quốc tế" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/travelliving_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8",Travel Living Channel
 https://s129135.cdn.mytvnet.vn/pkg20/live_dzones/tlc.smil/manifest.mpd
 #EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://i.imgur.com/kx8metk.png" group-title="WC",CCTV4
-https://dash.antik.sk/live/test_cctv_tizen/playlist.m3u8
+https://www.youtube.com/channel/UCFxz1T99wTusC3T1PzBTGxA
 #EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://i.imgur.com/W8JNs1s.png" group-title="WC",CCTV10
 http://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 #EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://i.imgur.com/SORrhtE.png" group-title="WC",CCTV14
 http://cdn4.skygo.mn/live/disk1/CCTV-14/HLSv3-FTA/CCTV-14.m3u8
+#EXTINF:-1 tvg-name="VOV1" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/2026/12/21/a204bfce-0ed8-44d4-a549-b2bb221d7ca9-Thumbnail_VOV1.png&width=320" group-title="RADIO FM",VOV1
+https://events.vtvdigital.vn/livestream/vov1-720p.m3u8
+#EXTINF:-1 tvg-name="VOV2" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/2026/12/21/5d2213aa-0ea6-409e-adce-d4da19f99794-Thumbnail_VOV2.png&width=320" group-title="RADIO FM",VOV2
+https://events.vtvdigital.vn/livestream/vov2-720p.m3u8
+#EXTINF:-1 tvg-name="VOV5" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/2026/12/21/e4255197-5d98-4896-81d7-19550786cf4e-Thumbnail_VOV5-i-ngo-i.png&width=320" group-title="RADIO FM",VOV5
+https://events.vtvdigital.vn/livestream/vov247-720p.m3u8
+#EXTINF:-1 tvg-name="FM90MHZ" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/2026/12/23/c7f34bc4-02e5-4e59-9502-20dcac6579b0-Thumb-FM90-th-thao-tv.png&width=320" group-title="RADIO FM",FM90MHZ
+https://events.vtvdigital.vn/livestream/hanoiaudio_1-720p.m3u8
+#EXTINF:-1 tvg-name="FM96MHZ" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/2026/12/23/bca86165-ac44-488b-9b75-fcce9ae09021-FM96-THUMBNAIL-KENH-VTVgo-500x281.webp&width=320" group-title="RADIO FM",FM96MHZ
+https://events.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
+#EXTINF:-1 tvg-name="FM99.9MHZ" tvg-logo="https://image.voh.com.vn/voh/image/2025/11/17/1-094355.png" group-title="RADIO FM",FM99.9MHZ
+https://s129136.cdn.mytvnet.vn/clrlive_10.m3u8?c=vstv669&q=medium&deviceType=127&userId=htvm_127657637&deviceId=&type=tv&p=0&zn=netott&rkey=htvm_127mC5yaVyT&ctl=239.172&hc=ctl20&sl=6&drmsrv=ctl20.mytvnet.vn&naddr=113.171.129.136&pkg=pkg40.hni&location=FPT&rbk=17216246154&pnode=172.16.237.69&isp=all
+#EXTINF:-1 tvg-name="FM95.6MHZ" tvg-logo="https://image.voh.com.vn/voh/image/2025/11/17/1-094355.png" group-title="RADIO FM",FM95.6MHZ
+https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05NS42LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.isr2nlUkXOPGSxT-KT8FcZQFCcXn58RZrCyqoB3zDGg-/htvc/VOH-FM95.6.adm.tms/chunks.m3u8
+#EXTINF:-1 tvg-name="FM92.5MHZ" tvg-logo="https://image.voh.com.vn/voh/image/2025/11/17/1-094355.png" group-title="RADIO FM",FM92.5MHZ
+https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05Mi41LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.u5XcdU9KljAz3HgehDbCBbNEvSzWNAQTEKkU-DwH2K8-/htvc/VOH-FM92.5.adm.tms/chunks.m3u8
